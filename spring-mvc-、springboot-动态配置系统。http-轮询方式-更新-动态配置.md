@@ -1,6 +1,6 @@
 # mars-config
 
-#### 介绍
+# #### 介绍
 spring mvc 、springboot 动态配置系统。http 轮询方式 更新 动态配置
 
 ##### 登录页
@@ -47,14 +47,14 @@ spring mvc 、springboot 动态配置系统。http 轮询方式 更新 动态配
 ##### jdk   ：1.8
 
 
-#### 安装教程
+# #### 安装教程
 
 1. 先创建数据库mars_db ,导入 sql目录下的 init.sql 文件
 2. mars-console 后端管理页面，直接使用外置tomcat 启动即可 端口默认：8080
 3. mars-spring-config 发布jar 后依赖当前jar 即可使用
 4. 访问地址：ip + port  账户：mars 密码：mars  权限：超级管理员
 
-#### 使用说明
+# #### 使用说明
 
 |配置参数|配置说明|是否必填|
 |---|---|---|
@@ -160,8 +160,8 @@ mars.config.http.server-address=192.168.0.108:8080
 
 ```
 
-#### 6、可通过 mars-test项目中的 springboot-test 参考使用demo 
-#### 7、如有问题请通过 mars-issue 提出 告诉我们。我们非常认真地对待错误和缺陷，在产品面前没有不重要的问题。不过在创建错误报告之前，请检查是否存在报告相同问题的issues。
+# #### 6、可通过 mars-test项目中的 springboot-test 参考使用demo 
+# #### 7、如有问题请通过 mars-issue 提出 告诉我们。我们非常认真地对待错误和缺陷，在产品面前没有不重要的问题。不过在创建错误报告之前，请检查是否存在报告相同问题的issues。
 
 
 ### 如有问题请联系官方qq群：52842583
